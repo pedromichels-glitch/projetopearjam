@@ -10,7 +10,7 @@
     font-family: Arial, Helvetica, sans-serif;
     line-height: 1.6;
     color: #222;
-    background: linear-gradient(to right, #e9ecef, #9fb3c6);
+    background-color: #555;
   }
   
   .container {
@@ -26,8 +26,9 @@
   header p {
     font-size: 1.1rem;
     color: #555;
-    margin-top: -50px;
+    margin-top: -80px;
     margin-bottom: 50px;
+
   }
   
   header img {
@@ -36,12 +37,13 @@
   
   section {
     margin: 10px;
-    text-align: left;
   }
   
   section img {
     max-width: 100%;
     border-radius: 10px;
+    background-color: #79161b;
+    border: 2px solid #79161b;
   }
   
   section h2 {
@@ -51,8 +53,12 @@
     font-size: 28px;
   }
   
+  section h2 + img{
+    text-align: center;
+  }
   section p {
     margin-bottom: 10px;
+    text-align: left;
   }
   
   hr {
@@ -65,7 +71,7 @@
     border-left: 5px solid #333;
     border-radius: 10px;
     width: 600px;
-    margin: 0 auto;
+    margin: 50px auto;
     padding: 10px 20px;
   }
   
@@ -73,4 +79,11 @@
     text-align: left;
     margin-left: 10px;
   }
+
+  section ul{
+    text-align: left;
+    list-style: circle inside;
+    margin: 20px;
+  }
+
   
